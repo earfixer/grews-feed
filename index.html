@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The GREWS</title>
+<style>
+body{font-family:-apple-system,Helvetica,Arial,sans-serif;max-width:560px;margin:0 auto;padding:24px 18px;color:#1b2333;background:#f7f5ef;line-height:1.5;font-size:18px}
+img{width:180px;border-radius:14px;display:block;margin:0 auto 12px}
+h1{text-align:center;margin:4px 0}.sub{text-align:center;color:#555;margin-top:0}
+a.btn{display:block;text-align:center;background:#16233f;color:#fff;text-decoration:none;padding:16px;border-radius:12px;font-size:20px;margin:18px 0 8px}
+a.btn2{display:block;text-align:center;border:2px solid #16233f;color:#16233f;text-decoration:none;padding:12px;border-radius:12px;margin:8px 0}
+h2{font-size:20px;margin-top:28px}.ep{background:#fff;border-radius:12px;padding:12px;margin:10px 0}
+.ep b{display:block;margin-bottom:6px}audio{width:100%}code{word-break:break-all;background:#fff;padding:2px 4px}
+</style></head><body>
+<img src="cover.jpg" alt="The GREWS cover">
+<h1>The GREWS</h1>
+<p class="sub">Dr. Eric Arriaga's personal morning news show</p>
+<a class="btn" href="podcast://earfixer.github.io/grews-feed/feed.xml">Add to your podcast app</a>
+<a class="btn2" href="#listen">Or just listen right here</a>
+<h2>How to add it</h2>
+<p><b>iPhone (Apple Podcasts):</b> tap the big button above, then tap <i>Follow</i>. If that doesn't work, open Podcasts, go to <i>Library</i>, tap the three dots at the top, choose <i>Follow a Show by URL</i>, and paste the link below.</p>
+<p><b>Mac:</b> open Podcasts, click <i>File</i>, then <i>Follow a Show by URL</i>, and paste the link below.</p>
+<p><b>Android or other apps</b> (Pocket Casts, Overcast, Podcast Addict): look for <i>Add by URL</i> or <i>Add RSS feed</i> and paste the link below.</p>
+<p>Show link: <code>https://earfixer.github.io/grews-feed/feed.xml</code></p>
+<h2 id="listen">Listen here</h2>
+<div id="eps">Loading episodes...</div>
+<script>
+fetch('feed.xml').then(r=>r.text()).then(t=>{const x=new DOMParser().parseFromString(t,'text/xml');
+const box=document.getElementById('eps');box.innerHTML='';
+x.querySelectorAll('item').forEach(it=>{const d=document.createElement('div');d.className='ep';
+const b=document.createElement('b');b.textContent=it.querySelector('title').textContent;
+const a=document.createElement('audio');a.controls=true;a.preload='none';a.src=it.querySelector('enclosure').getAttribute('url');
+d.append(b,a);box.append(d);});}).catch(()=>{document.getElementById('eps').textContent='Could not load episodes.';});
+</script>
+</body></html>
