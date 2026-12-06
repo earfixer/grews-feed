@@ -1,5 +1,17 @@
 [
   {
+    "guid": "gristory-ep01",
+    "title": "Gristory Ep. 1: Before Writing",
+    "description": "Episode 1 of Gristory, the history series told as drama, with every person and place explained from scratch. Before Writing: hunter-gatherers to the first towns, up to about 3500 BC. From Sudan and the Levant to Turkey, China, Japan, Pakistan, the Americas, Australia, the Sahara, Europe, Iraq, and Louisiana, with the evidence clearly marked apart from guesswork.",
+    "pubdate_iso": "2026-12-05T21:05:00+00:00",
+    "pubdate_rfc": "Sat, 05 Dec 2026 15:05:00 -0600",
+    "mp3_url": "https://github.com/earfixer/grews-feed/releases/download/gristory-ep01/gristory-ep01-before-writing.mp3",
+    "length": 20050508,
+    "duration": "00:55:42",
+    "transcript_url": "https://earfixer.github.io/grews-feed/transcripts/gristory-ep01-before-writing.vtt",
+    "tag": "gristory-ep01"
+  },
+  {
     "guid": "GREWS-2026-12-05",
     "title": "The GREWS: Saturday, December 5, 2026",
     "description": "Saturday, December 5, 2026. The F-16 pilot rescued near Oman and the questions about what brought the jet down, Russian missiles on Kyiv, Norway's Nobel committee chair, the November jobs report, the Supreme Court's coming voting-law argument, a Senate vote on nominees, Mississippi's Supreme Court map, Louisiana's December 12 runoffs, the Wreaths for Biloxi National Cemetery ceremony, and the local weather.",

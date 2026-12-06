@@ -6,7 +6,7 @@
 <atom:link href="https://earfixer.github.io/grews-feed/feed.xml" rel="self" type="application/rss+xml"/>
 <description>The GREWS is Dr. Eric's personal news show: world, national, and local news (New Orleans and the Mississippi Gulf Coast), told straight with both sides where there are two. Also home to Gristory, a long-form history series.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 05 Dec 2026 04:59:00 -0600</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 15:05:00 -0600</lastBuildDate>
 <itunes:author>The GREWS</itunes:author>
 <itunes:summary>The GREWS is Dr. Eric's personal news show: world, national, and local news (New Orleans and the Mississippi Gulf Coast), told straight with both sides where there are two. Also home to Gristory, a long-form history series.</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
@@ -16,6 +16,19 @@
 <image><url>https://earfixer.github.io/grews-feed/cover.jpg</url><title>The GREWS</title><link>https://earfixer.github.io/grews-feed/</link></image>
 <itunes:category text="News"/>
 <podcast:locked>yes</podcast:locked>
+<item>
+<title>Gristory Ep. 1: Before Writing</title>
+<description>Episode 1 of Gristory, the history series told as drama, with every person and place explained from scratch. Before Writing: hunter-gatherers to the first towns, up to about 3500 BC. From Sudan and the Levant to Turkey, China, Japan, Pakistan, the Americas, Australia, the Sahara, Europe, Iraq, and Louisiana, with the evidence clearly marked apart from guesswork.</description>
+<itunes:summary>Episode 1 of Gristory, the history series told as drama, with every person and place explained from scratch. Before Writing: hunter-gatherers to the first towns, up to about 3500 BC. From Sudan and the Levant to Turkey, China, Japan, Pakistan, the Americas, Australia, the Sahara, Europe, Iraq, and Louisiana, with the evidence clearly marked apart from guesswork.</itunes:summary>
+<pubDate>Sat, 05 Dec 2026 15:05:00 -0600</pubDate>
+<guid isPermaLink="false">gristory-ep01</guid>
+<enclosure url="https://github.com/earfixer/grews-feed/releases/download/gristory-ep01/gristory-ep01-before-writing.mp3" length="20050508" type="audio/mpeg"/>
+<itunes:duration>00:55:42</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://earfixer.github.io/grews-feed/cover.jpg"/>
+<podcast:transcript url="https://earfixer.github.io/grews-feed/transcripts/gristory-ep01-before-writing.vtt" type="text/vtt" language="en"/>
+</item>
 <item>
 <title>The GREWS: Saturday, December 5, 2026</title>
 <description>Saturday, December 5, 2026. The F-16 pilot rescued near Oman and the questions about what brought the jet down, Russian missiles on Kyiv, Norway's Nobel committee chair, the November jobs report, the Supreme Court's coming voting-law argument, a Senate vote on nominees, Mississippi's Supreme Court map, Louisiana's December 12 runoffs, the Wreaths for Biloxi National Cemetery ceremony, and the local weather.</description>
