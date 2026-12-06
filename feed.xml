@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>The GREWS</title>
+<link>https://earfixer.github.io/grews-feed/</link>
+<atom:link href="https://earfixer.github.io/grews-feed/feed.xml" rel="self" type="application/rss+xml"/>
+<description>The GREWS is Dr. Eric's personal news show: world, national, and local news (New Orleans and the Mississippi Gulf Coast), told straight with both sides where there are two. Also home to Gristory, a long-form history series.</description>
+<language>en-us</language>
+<lastBuildDate>Thu, 03 Dec 2026 09:01:00 -0600</lastBuildDate>
+<itunes:author>The GREWS</itunes:author>
+<itunes:summary>The GREWS is Dr. Eric's personal news show: world, national, and local news (New Orleans and the Mississippi Gulf Coast), told straight with both sides where there are two. Also home to Gristory, a long-form history series.</itunes:summary>
+<itunes:explicit>false</itunes:explicit>
+<itunes:type>episodic</itunes:type>
+<itunes:block>yes</itunes:block>
+<itunes:image href="https://earfixer.github.io/grews-feed/cover.jpg"/>
+<image><url>https://earfixer.github.io/grews-feed/cover.jpg</url><title>The GREWS</title><link>https://earfixer.github.io/grews-feed/</link></image>
+<itunes:category text="News"/>
+<podcast:locked>yes</podcast:locked>
+<item>
+<title>The GREWS: Thursday, December 3, 2026</title>
+<description>Thursday, December 3, 2026. A Russian strike on a shopping centre in Kyiv, Iran's claim that a tanker hit a sea mine in the Strait of Hormuz, the World Meteorological Organization on the current El Niño, Supreme Court arguments over bans on AR-15 style rifles, proposed school meal rules, a stormy day for southeast Louisiana and the Mississippi coast, and Mississippi's new Supreme Court district map.</description>
+<itunes:summary>Thursday, December 3, 2026. A Russian strike on a shopping centre in Kyiv, Iran's claim that a tanker hit a sea mine in the Strait of Hormuz, the World Meteorological Organization on the current El Niño, Supreme Court arguments over bans on AR-15 style rifles, proposed school meal rules, a stormy day for southeast Louisiana and the Mississippi coast, and Mississippi's new Supreme Court district map.</itunes:summary>
+<pubDate>Thu, 03 Dec 2026 09:01:00 -0600</pubDate>
+<guid isPermaLink="false">GREWS-2026-12-03</guid>
+<enclosure url="https://github.com/earfixer/grews-feed/releases/download/GREWS-2026-12-03/GREWS-2026-12-03.mp3" length="1464912" type="audio/mpeg"/>
+<itunes:duration>00:04:04</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://earfixer.github.io/grews-feed/cover.jpg"/>
+<podcast:transcript url="https://earfixer.github.io/grews-feed/transcripts/GREWS-2026-12-03.vtt" type="text/vtt" language="en"/>
+</item>
+</channel>
+</rss>
