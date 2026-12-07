@@ -6,7 +6,7 @@
 <atom:link href="https://earfixer.github.io/grews-feed/feed.xml" rel="self" type="application/rss+xml"/>
 <description>The GREWS is Dr. Eric's personal news show: world, national, and local news (New Orleans and the Mississippi Gulf Coast), told straight with both sides where there are two. Also home to Gristory, a long-form history series.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 06 Dec 2026 05:03:00 -0600</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 05:12:00 -0600</lastBuildDate>
 <itunes:author>The GREWS</itunes:author>
 <itunes:summary>The GREWS is Dr. Eric's personal news show: world, national, and local news (New Orleans and the Mississippi Gulf Coast), told straight with both sides where there are two. Also home to Gristory, a long-form history series.</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
@@ -16,6 +16,19 @@
 <image><url>https://earfixer.github.io/grews-feed/cover.jpg</url><title>The GREWS</title><link>https://earfixer.github.io/grews-feed/</link></image>
 <itunes:category text="News"/>
 <podcast:locked>yes</podcast:locked>
+<item>
+<title>The GREWS: Monday, December 7, 2026</title>
+<description>F-16 friendly fire finding near Hormuz; Eisenkot forms Israeli government; Ukraine strikes; shutdown deadline and Iran war funding; Fed expected to hike; Schumer to retire; Arkansas tornado; riverboat crash hearing; Mardi Gras barriers; Biloxi train-truck crash.</description>
+<itunes:summary>F-16 friendly fire finding near Hormuz; Eisenkot forms Israeli government; Ukraine strikes; shutdown deadline and Iran war funding; Fed expected to hike; Schumer to retire; Arkansas tornado; riverboat crash hearing; Mardi Gras barriers; Biloxi train-truck crash.</itunes:summary>
+<pubDate>Mon, 07 Dec 2026 05:12:00 -0600</pubDate>
+<guid isPermaLink="false">GREWS-2026-12-07</guid>
+<enclosure url="https://github.com/earfixer/grews-feed/releases/download/GREWS-2026-12-07/GREWS-2026-12-07.mp3" length="2213280" type="audio/mpeg"/>
+<itunes:duration>00:06:09</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://earfixer.github.io/grews-feed/cover.jpg"/>
+<podcast:transcript url="https://earfixer.github.io/grews-feed/transcripts/GREWS-2026-12-07.vtt" type="text/vtt" language="en"/>
+</item>
 <item>
 <title>The GREWS: Sunday, December 6, 2026</title>
 <description>Sunday, December 6, 2026. The F-16 downed near the Strait of Hormuz and the competing accounts of why, Iran's foreign minister at the Doha Forum, the Houthis and Lebanon, Ukraine, the execution of Nidal Hasan at Fort Hood, the president's defense forum speech, a new White House press secretary, and local news: weekend storms, the American Heritage wreck removal, a Bywater arrest, Popp's Ferry Road, and the December 12 runoffs.</description>
