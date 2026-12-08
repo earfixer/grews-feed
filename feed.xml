@@ -6,7 +6,7 @@
 <atom:link href="https://earfixer.github.io/grews-feed/feed.xml" rel="self" type="application/rss+xml"/>
 <description>The GREWS is Dr. Eric's personal news show: world, national, and local news (New Orleans and the Mississippi Gulf Coast), told straight with both sides where there are two. Also home to Gristory, a long-form history series.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 07 Dec 2026 05:12:00 -0600</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 05:05:00 -0600</lastBuildDate>
 <itunes:author>The GREWS</itunes:author>
 <itunes:summary>The GREWS is Dr. Eric's personal news show: world, national, and local news (New Orleans and the Mississippi Gulf Coast), told straight with both sides where there are two. Also home to Gristory, a long-form history series.</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
@@ -16,6 +16,19 @@
 <image><url>https://earfixer.github.io/grews-feed/cover.jpg</url><title>The GREWS</title><link>https://earfixer.github.io/grews-feed/</link></image>
 <itunes:category text="News"/>
 <podcast:locked>yes</podcast:locked>
+<item>
+<title>The GREWS: Tuesday, December 8, 2026</title>
+<description>Tankers hit in Hormuz; Iran halts direct US contacts; Eisenkot confidence vote by Dec 14; Ukraine blackout in Chernihiv; shutdown deadline Friday; Fed decision Wednesday; West Bank gang RICO indictment; Lincoln Beach groundbreaking; Hancock County beach restoration.</description>
+<itunes:summary>Tankers hit in Hormuz; Iran halts direct US contacts; Eisenkot confidence vote by Dec 14; Ukraine blackout in Chernihiv; shutdown deadline Friday; Fed decision Wednesday; West Bank gang RICO indictment; Lincoln Beach groundbreaking; Hancock County beach restoration.</itunes:summary>
+<pubDate>Tue, 08 Dec 2026 05:05:00 -0600</pubDate>
+<guid isPermaLink="false">GREWS-2026-12-08</guid>
+<enclosure url="https://github.com/earfixer/grews-feed/releases/download/GREWS-2026-12-08/GREWS-2026-12-08.mp3" length="2105424" type="audio/mpeg"/>
+<itunes:duration>00:05:51</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://earfixer.github.io/grews-feed/cover.jpg"/>
+<podcast:transcript url="https://earfixer.github.io/grews-feed/transcripts/GREWS-2026-12-08.vtt" type="text/vtt" language="en"/>
+</item>
 <item>
 <title>The GREWS: Monday, December 7, 2026</title>
 <description>F-16 friendly fire finding near Hormuz; Eisenkot forms Israeli government; Ukraine strikes; shutdown deadline and Iran war funding; Fed expected to hike; Schumer to retire; Arkansas tornado; riverboat crash hearing; Mardi Gras barriers; Biloxi train-truck crash.</description>
