@@ -6,7 +6,7 @@
 <atom:link href="https://earfixer.github.io/grews-feed/feed.xml" rel="self" type="application/rss+xml"/>
 <description>The GREWS is Dr. Eric's personal news show: world, national, and local news (New Orleans and the Mississippi Gulf Coast), told straight with both sides where there are two. Also home to Gristory, a long-form history series.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 09 Dec 2026 00:34:00 -0600</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 11:03:00 -0600</lastBuildDate>
 <itunes:author>The GREWS</itunes:author>
 <itunes:summary>The GREWS is Dr. Eric's personal news show: world, national, and local news (New Orleans and the Mississippi Gulf Coast), told straight with both sides where there are two. Also home to Gristory, a long-form history series.</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
@@ -16,6 +16,19 @@
 <image><url>https://earfixer.github.io/grews-feed/cover.jpg</url><title>The GREWS</title><link>https://earfixer.github.io/grews-feed/</link></image>
 <itunes:category text="News"/>
 <podcast:locked>yes</podcast:locked>
+<item>
+<title>The GREWS: Wednesday, December 9, 2026</title>
+<description>Houthi strike damages Riyadh's Kingdom Tower; Israel coalition talks with UTJ; Russian strikes on Ukraine; shutdown deadline Friday; Fed decision today; AOC Senate run; Nvidia chip-diversion charges; Dow Hahnville 1,4-dioxane releases; NOLA school-closure lawsuit; Hancock County sheriff sworn in; Biloxi library cuts; weekend storms.</description>
+<itunes:summary>Houthi strike damages Riyadh's Kingdom Tower; Israel coalition talks with UTJ; Russian strikes on Ukraine; shutdown deadline Friday; Fed decision today; AOC Senate run; Nvidia chip-diversion charges; Dow Hahnville 1,4-dioxane releases; NOLA school-closure lawsuit; Hancock County sheriff sworn in; Biloxi library cuts; weekend storms.</itunes:summary>
+<pubDate>Wed, 09 Dec 2026 11:03:00 -0600</pubDate>
+<guid isPermaLink="false">GREWS-2026-12-09</guid>
+<enclosure url="https://github.com/earfixer/grews-feed/releases/download/GREWS-2026-12-09/GREWS-2026-12-09.mp3" length="2083392" type="audio/mpeg"/>
+<itunes:duration>00:05:47</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://earfixer.github.io/grews-feed/cover.jpg"/>
+<podcast:transcript url="https://earfixer.github.io/grews-feed/transcripts/GREWS-2026-12-09.vtt" type="text/vtt" language="en"/>
+</item>
 <item>
 <title>Gristory Ep. 3: Pharaohs and Pyramids</title>
 <description>Episode 3 of Gristory, the history series told as drama, with every person and place explained from scratch. Pharaohs and Pyramids: Egypt's Old Kingdom, about 3100 to 2180 BC. Djoser and the Step Pyramid, Imhotep, Sneferu's learning curve from Meidum to the Bent and Red Pyramids, Khufu and the Great Pyramid, who actually built it, Khafre and the Sphinx, the Pyramid Texts, Nubia upriver, and why the Old Kingdom fell, with check-ins on Iraq, Iran, the Indus, China, Japan, Africa, the Americas, and Louisiana. Evidence is marked apart from guesswork.</description>
