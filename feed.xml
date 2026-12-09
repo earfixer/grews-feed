@@ -6,7 +6,7 @@
 <atom:link href="https://earfixer.github.io/grews-feed/feed.xml" rel="self" type="application/rss+xml"/>
 <description>The GREWS is Dr. Eric's personal news show: world, national, and local news (New Orleans and the Mississippi Gulf Coast), told straight with both sides where there are two. Also home to Gristory, a long-form history series.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 08 Dec 2026 09:11:00 -0600</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 00:34:00 -0600</lastBuildDate>
 <itunes:author>The GREWS</itunes:author>
 <itunes:summary>The GREWS is Dr. Eric's personal news show: world, national, and local news (New Orleans and the Mississippi Gulf Coast), told straight with both sides where there are two. Also home to Gristory, a long-form history series.</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
@@ -16,6 +16,19 @@
 <image><url>https://earfixer.github.io/grews-feed/cover.jpg</url><title>The GREWS</title><link>https://earfixer.github.io/grews-feed/</link></image>
 <itunes:category text="News"/>
 <podcast:locked>yes</podcast:locked>
+<item>
+<title>Gristory Ep. 3: Pharaohs and Pyramids</title>
+<description>Episode 3 of Gristory, the history series told as drama, with every person and place explained from scratch. Pharaohs and Pyramids: Egypt's Old Kingdom, about 3100 to 2180 BC. Djoser and the Step Pyramid, Imhotep, Sneferu's learning curve from Meidum to the Bent and Red Pyramids, Khufu and the Great Pyramid, who actually built it, Khafre and the Sphinx, the Pyramid Texts, Nubia upriver, and why the Old Kingdom fell, with check-ins on Iraq, Iran, the Indus, China, Japan, Africa, the Americas, and Louisiana. Evidence is marked apart from guesswork.</description>
+<itunes:summary>Episode 3 of Gristory, the history series told as drama, with every person and place explained from scratch. Pharaohs and Pyramids: Egypt's Old Kingdom, about 3100 to 2180 BC. Djoser and the Step Pyramid, Imhotep, Sneferu's learning curve from Meidum to the Bent and Red Pyramids, Khufu and the Great Pyramid, who actually built it, Khafre and the Sphinx, the Pyramid Texts, Nubia upriver, and why the Old Kingdom fell, with check-ins on Iraq, Iran, the Indus, China, Japan, Africa, the Americas, and Louisiana. Evidence is marked apart from guesswork.</itunes:summary>
+<pubDate>Wed, 09 Dec 2026 00:34:00 -0600</pubDate>
+<guid isPermaLink="false">gristory-ep03</guid>
+<enclosure url="https://github.com/earfixer/grews-feed/releases/download/gristory-ep03/gristory-ep03-pharaohs-and-pyramids.mp3" length="24091580" type="audio/mpeg"/>
+<itunes:duration>01:06:55</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://earfixer.github.io/grews-feed/cover.jpg"/>
+<podcast:transcript url="https://earfixer.github.io/grews-feed/transcripts/gristory-ep03-pharaohs-and-pyramids.vtt" type="text/vtt" language="en"/>
+</item>
 <item>
 <title>Gristory Ep. 2: The Whole World Was Busy</title>
 <description>Episode 2 of Gristory, the history series told as drama, with every person and place explained from scratch. The Whole World Was Busy: writing, Sumer, and the first grudge matches, about 3500 to 2300 BC. The invention of writing at Uruk, the death pits of Ur, the century-long feud between Lagash and Umma, Ebla and Mari, Elam and the Burned City in Iran, Egypt's first kings and Nubia, the Indus cities, Liangzhu's dams in China, Jomon Japan, Caral in Peru, Stonehenge, Sargon's rise, and Watson Brake in Louisiana, with the evidence clearly marked apart from guesswork.</description>
