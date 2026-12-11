@@ -6,7 +6,7 @@
 <atom:link href="https://earfixer.github.io/grews-feed/feed.xml" rel="self" type="application/rss+xml"/>
 <description>The GREWS is Dr. Eric's personal news show: world, national, and local news (New Orleans and the Mississippi Gulf Coast), told straight with both sides where there are two. Also home to Gristory, a long-form history series.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 10 Dec 2026 05:15:00 -0600</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 05:00:00 -0600</lastBuildDate>
 <itunes:author>The GREWS</itunes:author>
 <itunes:summary>The GREWS is Dr. Eric's personal news show: world, national, and local news (New Orleans and the Mississippi Gulf Coast), told straight with both sides where there are two. Also home to Gristory, a long-form history series.</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
@@ -16,6 +16,19 @@
 <image><url>https://earfixer.github.io/grews-feed/cover.jpg</url><title>The GREWS</title><link>https://earfixer.github.io/grews-feed/</link></image>
 <itunes:category text="News"/>
 <podcast:locked>yes</podcast:locked>
+<item>
+<title>The GREWS: Friday, December 11, 2026</title>
+<description>Eisenkot ousts Netanyahu as Israel's PM; Russian strikes hit Kyiv bridge; Saudi prince skips G20; Senate races shutdown deadline; House Iran war powers vote; AI cyberattacks on state unemployment sites; NOLA data center rules; MS Senate redistricting; weekend rain.</description>
+<itunes:summary>Eisenkot ousts Netanyahu as Israel's PM; Russian strikes hit Kyiv bridge; Saudi prince skips G20; Senate races shutdown deadline; House Iran war powers vote; AI cyberattacks on state unemployment sites; NOLA data center rules; MS Senate redistricting; weekend rain.</itunes:summary>
+<pubDate>Fri, 11 Dec 2026 05:00:00 -0600</pubDate>
+<guid isPermaLink="false">GREWS-2026-12-11</guid>
+<enclosure url="https://github.com/earfixer/grews-feed/releases/download/GREWS-2026-12-11/GREWS-2026-12-11.mp3" length="2048112" type="audio/mpeg"/>
+<itunes:duration>00:05:41</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://earfixer.github.io/grews-feed/cover.jpg"/>
+<podcast:transcript url="https://earfixer.github.io/grews-feed/transcripts/GREWS-2026-12-11.vtt" type="text/vtt" language="en"/>
+</item>
 <item>
 <title>The GREWS: Thursday, December 10, 2026</title>
 <description>Israel vote on Eisenkot government; Putin news conference and Ukraine talks; Fed rate hike; shutdown deadline; federal hemp THC limit; Dow water testing; Mississippi House redistricting; weekend storms.</description>
