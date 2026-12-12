@@ -1,7 +1,10 @@
-# The GREWS feed
+# Blarpo podcast feeds
 
-Podcast feed for The GREWS, Dr. Eric's personal news show (plus the Gristory history series).
-Feed URL: https://earfixer.github.io/grews-feed/feed.xml
+Two private (unlisted, `itunes:block`) podcast feeds for Dr. Eric, served by GitHub Pages. Landing page: https://earfixer.github.io/grews-feed/
 
-Audio lives in this repo's Releases; transcripts (WebVTT) and the feed are served by GitHub Pages.
-This feed is public but unlisted (`itunes:block`), so it stays out of the Apple Podcasts directory.
+| Podcast | Feed | Files | Prefix |
+|---|---|---|---|
+| History According to Blarpo (formerly Gristory) | https://earfixer.github.io/grews-feed/feed.xml | `feed.xml`, `episodes.json`, `transcripts/` | `gristory-` (never deleted) |
+| Blarpo News (formerly The GREWS) | https://earfixer.github.io/grews-feed/news/feed.xml | `news/feed.xml`, `news/episodes.json`, `news/transcripts/` | `GREWS-` (kept 7 days) |
+
+Audio lives in this repo's Releases (one release per tag). Tools are in /workspace/grews-feed-tools (publish_episode.py --feed news|history, prune_news.py).
