@@ -107,44 +107,5 @@
 <itunes:image href="https://earfixer.github.io/grews-feed/news/cover.jpg"/>
 <podcast:transcript url="https://earfixer.github.io/grews-feed/news/transcripts/GREWS-2026-12-06.vtt" type="text/vtt" language="en"/>
 </item>
-<item>
-<title>Blarpo News: Saturday, December 5, 2026</title>
-<description>Saturday, December 5, 2026. The F-16 pilot rescued near Oman and the questions about what brought the jet down, Russian missiles on Kyiv, Norway's Nobel committee chair, the November jobs report, the Supreme Court's coming voting-law argument, a Senate vote on nominees, Mississippi's Supreme Court map, Louisiana's December 12 runoffs, the Wreaths for Biloxi National Cemetery ceremony, and the local weather.</description>
-<itunes:summary>Saturday, December 5, 2026. The F-16 pilot rescued near Oman and the questions about what brought the jet down, Russian missiles on Kyiv, Norway's Nobel committee chair, the November jobs report, the Supreme Court's coming voting-law argument, a Senate vote on nominees, Mississippi's Supreme Court map, Louisiana's December 12 runoffs, the Wreaths for Biloxi National Cemetery ceremony, and the local weather.</itunes:summary>
-<pubDate>Sat, 05 Dec 2026 04:59:00 -0600</pubDate>
-<guid isPermaLink="false">GREWS-2026-12-05</guid>
-<enclosure url="https://github.com/earfixer/grews-feed/releases/download/GREWS-2026-12-05/GREWS-2026-12-05.mp3" length="1814112" type="audio/mpeg"/>
-<itunes:duration>00:05:02</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<itunes:episodeType>full</itunes:episodeType>
-<itunes:image href="https://earfixer.github.io/grews-feed/news/cover.jpg"/>
-<podcast:transcript url="https://earfixer.github.io/grews-feed/news/transcripts/GREWS-2026-12-05.vtt" type="text/vtt" language="en"/>
-</item>
-<item>
-<title>Blarpo News: Friday, December 4, 2026</title>
-<description>Friday, December 4, 2026. Iran's conditions for reopening the Strait of Hormuz, overnight Ukrainian drone strikes, a record-low jobless claims figure and November job cuts, the Supreme Court's decision on a Maine school vaccine exemption case, Mississippi's Supreme Court redistricting bill, the Essence Festival leaving New Orleans in 2027, the Nolan Wells case in Ocean Springs, and the weekend forecast.</description>
-<itunes:summary>Friday, December 4, 2026. Iran's conditions for reopening the Strait of Hormuz, overnight Ukrainian drone strikes, a record-low jobless claims figure and November job cuts, the Supreme Court's decision on a Maine school vaccine exemption case, Mississippi's Supreme Court redistricting bill, the Essence Festival leaving New Orleans in 2027, the Nolan Wells case in Ocean Springs, and the weekend forecast.</itunes:summary>
-<pubDate>Fri, 04 Dec 2026 05:09:00 -0600</pubDate>
-<guid isPermaLink="false">GREWS-2026-12-04</guid>
-<enclosure url="https://github.com/earfixer/grews-feed/releases/download/GREWS-2026-12-04/GREWS-2026-12-04.mp3" length="1680336" type="audio/mpeg"/>
-<itunes:duration>00:04:40</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<itunes:episodeType>full</itunes:episodeType>
-<itunes:image href="https://earfixer.github.io/grews-feed/news/cover.jpg"/>
-<podcast:transcript url="https://earfixer.github.io/grews-feed/news/transcripts/GREWS-2026-12-04.vtt" type="text/vtt" language="en"/>
-</item>
-<item>
-<title>Blarpo News: Thursday, December 3, 2026</title>
-<description>Thursday, December 3, 2026. A Russian strike on a shopping centre in Kyiv, Iran's claim that a tanker hit a sea mine in the Strait of Hormuz, the World Meteorological Organization on the current El Niño, Supreme Court arguments over bans on AR-15 style rifles, proposed school meal rules, a stormy day for southeast Louisiana and the Mississippi coast, and Mississippi's new Supreme Court district map.</description>
-<itunes:summary>Thursday, December 3, 2026. A Russian strike on a shopping centre in Kyiv, Iran's claim that a tanker hit a sea mine in the Strait of Hormuz, the World Meteorological Organization on the current El Niño, Supreme Court arguments over bans on AR-15 style rifles, proposed school meal rules, a stormy day for southeast Louisiana and the Mississippi coast, and Mississippi's new Supreme Court district map.</itunes:summary>
-<pubDate>Thu, 03 Dec 2026 09:01:00 -0600</pubDate>
-<guid isPermaLink="false">GREWS-2026-12-03</guid>
-<enclosure url="https://github.com/earfixer/grews-feed/releases/download/GREWS-2026-12-03/GREWS-2026-12-03.mp3" length="1464912" type="audio/mpeg"/>
-<itunes:duration>00:04:04</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<itunes:episodeType>full</itunes:episodeType>
-<itunes:image href="https://earfixer.github.io/grews-feed/news/cover.jpg"/>
-<podcast:transcript url="https://earfixer.github.io/grews-feed/news/transcripts/GREWS-2026-12-03.vtt" type="text/vtt" language="en"/>
-</item>
 </channel>
 </rss>
