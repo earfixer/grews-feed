@@ -107,18 +107,5 @@
 <itunes:image href="https://earfixer.github.io/grews-feed/news/cover.jpg"/>
 <podcast:transcript url="https://earfixer.github.io/grews-feed/news/transcripts/GREWS-2026-12-07.vtt" type="text/vtt" language="en"/>
 </item>
-<item>
-<title>Blarpo News: Sunday, December 6, 2026</title>
-<description>Sunday, December 6, 2026. The F-16 downed near the Strait of Hormuz and the competing accounts of why, Iran's foreign minister at the Doha Forum, the Houthis and Lebanon, Ukraine, the execution of Nidal Hasan at Fort Hood, the president's defense forum speech, a new White House press secretary, and local news: weekend storms, the American Heritage wreck removal, a Bywater arrest, Popp's Ferry Road, and the December 12 runoffs.</description>
-<itunes:summary>Sunday, December 6, 2026. The F-16 downed near the Strait of Hormuz and the competing accounts of why, Iran's foreign minister at the Doha Forum, the Houthis and Lebanon, Ukraine, the execution of Nidal Hasan at Fort Hood, the president's defense forum speech, a new White House press secretary, and local news: weekend storms, the American Heritage wreck removal, a Bywater arrest, Popp's Ferry Road, and the December 12 runoffs.</itunes:summary>
-<pubDate>Sun, 06 Dec 2026 05:03:00 -0600</pubDate>
-<guid isPermaLink="false">GREWS-2026-12-06</guid>
-<enclosure url="https://github.com/earfixer/grews-feed/releases/download/GREWS-2026-12-06/GREWS-2026-12-06.mp3" length="2027088" type="audio/mpeg"/>
-<itunes:duration>00:05:38</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<itunes:episodeType>full</itunes:episodeType>
-<itunes:image href="https://earfixer.github.io/grews-feed/news/cover.jpg"/>
-<podcast:transcript url="https://earfixer.github.io/grews-feed/news/transcripts/GREWS-2026-12-06.vtt" type="text/vtt" language="en"/>
-</item>
 </channel>
 </rss>
