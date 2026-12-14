@@ -107,18 +107,5 @@
 <itunes:image href="https://earfixer.github.io/grews-feed/news/cover.jpg"/>
 <podcast:transcript url="https://earfixer.github.io/grews-feed/news/transcripts/GREWS-2026-12-08.vtt" type="text/vtt" language="en"/>
 </item>
-<item>
-<title>Blarpo News: Monday, December 7, 2026</title>
-<description>F-16 friendly fire finding near Hormuz; Eisenkot forms Israeli government; Ukraine strikes; shutdown deadline and Iran war funding; Fed expected to hike; Schumer to retire; Arkansas tornado; riverboat crash hearing; Mardi Gras barriers; Biloxi train-truck crash.</description>
-<itunes:summary>F-16 friendly fire finding near Hormuz; Eisenkot forms Israeli government; Ukraine strikes; shutdown deadline and Iran war funding; Fed expected to hike; Schumer to retire; Arkansas tornado; riverboat crash hearing; Mardi Gras barriers; Biloxi train-truck crash.</itunes:summary>
-<pubDate>Mon, 07 Dec 2026 05:12:00 -0600</pubDate>
-<guid isPermaLink="false">GREWS-2026-12-07</guid>
-<enclosure url="https://github.com/earfixer/grews-feed/releases/download/GREWS-2026-12-07/GREWS-2026-12-07.mp3" length="2213280" type="audio/mpeg"/>
-<itunes:duration>00:06:09</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<itunes:episodeType>full</itunes:episodeType>
-<itunes:image href="https://earfixer.github.io/grews-feed/news/cover.jpg"/>
-<podcast:transcript url="https://earfixer.github.io/grews-feed/news/transcripts/GREWS-2026-12-07.vtt" type="text/vtt" language="en"/>
-</item>
 </channel>
 </rss>
