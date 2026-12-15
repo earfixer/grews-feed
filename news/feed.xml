@@ -6,7 +6,7 @@
 <atom:link href="https://earfixer.github.io/grews-feed/news/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Blarpo News is Dr. Eric's personal morning news show, read by a British newsreader: world, national, and local news (New Orleans and the Mississippi Gulf Coast), told straight with both sides where there are two. Formerly The GREWS. Episodes are kept for one week.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 14 Dec 2026 05:20:00 -0600</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 05:02:00 -0600</lastBuildDate>
 <itunes:author>Blarpo</itunes:author>
 <itunes:summary>Blarpo News is Dr. Eric's personal morning news show, read by a British newsreader: world, national, and local news (New Orleans and the Mississippi Gulf Coast), told straight with both sides where there are two. Formerly The GREWS. Episodes are kept for one week.</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
@@ -16,6 +16,19 @@
 <image><url>https://earfixer.github.io/grews-feed/news/cover.jpg</url><title>Blarpo News</title><link>https://earfixer.github.io/grews-feed/</link></image>
 <itunes:category text="News"/>
 <podcast:locked>yes</podcast:locked>
+<item>
+<title>Blarpo News: Tuesday, December 15, 2026</title>
+<description>G20 final day: Putin's video address and European pushback, AI and energy talks, Trump-Xi dinner; new Strait of Hormuz tanker attacks; Senate advances farm bill, House retries NDAA amid Iran fight; Comey leak case dismissed; Supreme Court leaves Louisiana Ten Commandments law in place; National Guard returning to New Orleans; Gulf Coast freeze watch tonight; Mississippi unemployment system still offline; Jesuit exams and basketball.</description>
+<itunes:summary>G20 final day: Putin's video address and European pushback, AI and energy talks, Trump-Xi dinner; new Strait of Hormuz tanker attacks; Senate advances farm bill, House retries NDAA amid Iran fight; Comey leak case dismissed; Supreme Court leaves Louisiana Ten Commandments law in place; National Guard returning to New Orleans; Gulf Coast freeze watch tonight; Mississippi unemployment system still offline; Jesuit exams and basketball.</itunes:summary>
+<pubDate>Tue, 15 Dec 2026 05:02:00 -0600</pubDate>
+<guid isPermaLink="false">GREWS-2026-12-15</guid>
+<enclosure url="https://github.com/earfixer/grews-feed/releases/download/GREWS-2026-12-15/GREWS-2026-12-15.mp3" length="3930192" type="audio/mpeg"/>
+<itunes:duration>00:10:55</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://earfixer.github.io/grews-feed/news/cover.jpg"/>
+<podcast:transcript url="https://earfixer.github.io/grews-feed/news/transcripts/GREWS-2026-12-15.vtt" type="text/vtt" language="en"/>
+</item>
 <item>
 <title>Blarpo News: Monday, December 14, 2026</title>
 <description>G20 opens in Miami; Iran tanker claims and Kuwait drone attack; Gansu earthquake; Congress's last week: farm bill and Iran war limits in the defense bill; coldest air of the season; Mississippi cyberattacks and new legislative maps; Jesuit powerlifting.</description>
