@@ -6,7 +6,7 @@
 <atom:link href="https://earfixer.github.io/grews-feed/news/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Blarpo News is Dr. Eric's personal morning news show, read by a British newsreader: world, national, and local news (New Orleans and the Mississippi Gulf Coast), told straight with both sides where there are two. Formerly The GREWS. Episodes are kept for one week.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 16 Dec 2026 05:10:00 -0600</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 05:07:00 -0600</lastBuildDate>
 <itunes:author>Blarpo</itunes:author>
 <itunes:summary>Blarpo News is Dr. Eric's personal morning news show, read by a British newsreader: world, national, and local news (New Orleans and the Mississippi Gulf Coast), told straight with both sides where there are two. Formerly The GREWS. Episodes are kept for one week.</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
@@ -16,6 +16,19 @@
 <image><url>https://earfixer.github.io/grews-feed/news/cover.jpg</url><title>Blarpo News</title><link>https://earfixer.github.io/grews-feed/</link></image>
 <itunes:category text="News"/>
 <podcast:locked>yes</podcast:locked>
+<item>
+<title>Blarpo News: Thursday, December 17, 2026</title>
+<description>Iran widens Gulf shipping attacks; 4 UN peacekeepers killed in Syria; Ukraine-Russia POW swap and holiday-truce talks; Trump-Xi dinner accounts clash; Trump vetoes Epstein files bill, override vote today; NDAA fails again, FISA extension; Louisiana school-funding and teacher-raise plan; Orleans court goes remote over TB; Gulfport-Biloxi runway; Jesuit Christmas concert.</description>
+<itunes:summary>Iran widens Gulf shipping attacks; 4 UN peacekeepers killed in Syria; Ukraine-Russia POW swap and holiday-truce talks; Trump-Xi dinner accounts clash; Trump vetoes Epstein files bill, override vote today; NDAA fails again, FISA extension; Louisiana school-funding and teacher-raise plan; Orleans court goes remote over TB; Gulfport-Biloxi runway; Jesuit Christmas concert.</itunes:summary>
+<pubDate>Thu, 17 Dec 2026 05:07:00 -0600</pubDate>
+<guid isPermaLink="false">GREWS-2026-12-17</guid>
+<enclosure url="https://github.com/earfixer/grews-feed/releases/download/GREWS-2026-12-17/GREWS-2026-12-17.mp3" length="3861360" type="audio/mpeg"/>
+<itunes:duration>00:10:44</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://earfixer.github.io/grews-feed/news/cover.jpg"/>
+<podcast:transcript url="https://earfixer.github.io/grews-feed/news/transcripts/GREWS-2026-12-17.vtt" type="text/vtt" language="en"/>
+</item>
 <item>
 <title>Blarpo News: Wednesday, December 16, 2026</title>
 <description>G20 ends with the Doral Declaration; Russia-Ukraine prisoner swap; Iran blockade threats and tanker claim; NDAA fails again in the House; Border Patrol agent charged in Alex Pretti killing; freeze warning, New Orleans school board vote, Jesuit Advent evening.</description>
