@@ -107,31 +107,5 @@
 <itunes:image href="https://earfixer.github.io/grews-feed/news/cover.jpg"/>
 <podcast:transcript url="https://earfixer.github.io/grews-feed/news/transcripts/GREWS-2026-12-12.vtt" type="text/vtt" language="en"/>
 </item>
-<item>
-<title>Blarpo News: Friday, December 11, 2026</title>
-<description>Eisenkot ousts Netanyahu as Israel's PM; Russian strikes hit Kyiv bridge; Saudi prince skips G20; Senate races shutdown deadline; House Iran war powers vote; AI cyberattacks on state unemployment sites; NOLA data center rules; MS Senate redistricting; weekend rain.</description>
-<itunes:summary>Eisenkot ousts Netanyahu as Israel's PM; Russian strikes hit Kyiv bridge; Saudi prince skips G20; Senate races shutdown deadline; House Iran war powers vote; AI cyberattacks on state unemployment sites; NOLA data center rules; MS Senate redistricting; weekend rain.</itunes:summary>
-<pubDate>Fri, 11 Dec 2026 05:00:00 -0600</pubDate>
-<guid isPermaLink="false">GREWS-2026-12-11</guid>
-<enclosure url="https://github.com/earfixer/grews-feed/releases/download/GREWS-2026-12-11/GREWS-2026-12-11.mp3" length="2048112" type="audio/mpeg"/>
-<itunes:duration>00:05:41</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<itunes:episodeType>full</itunes:episodeType>
-<itunes:image href="https://earfixer.github.io/grews-feed/news/cover.jpg"/>
-<podcast:transcript url="https://earfixer.github.io/grews-feed/news/transcripts/GREWS-2026-12-11.vtt" type="text/vtt" language="en"/>
-</item>
-<item>
-<title>Blarpo News: Thursday, December 10, 2026</title>
-<description>Israel vote on Eisenkot government; Putin news conference and Ukraine talks; Fed rate hike; shutdown deadline; federal hemp THC limit; Dow water testing; Mississippi House redistricting; weekend storms.</description>
-<itunes:summary>Israel vote on Eisenkot government; Putin news conference and Ukraine talks; Fed rate hike; shutdown deadline; federal hemp THC limit; Dow water testing; Mississippi House redistricting; weekend storms.</itunes:summary>
-<pubDate>Thu, 10 Dec 2026 05:15:00 -0600</pubDate>
-<guid isPermaLink="false">GREWS-2026-12-10</guid>
-<enclosure url="https://github.com/earfixer/grews-feed/releases/download/GREWS-2026-12-10/GREWS-2026-12-10.mp3" length="2064960" type="audio/mpeg"/>
-<itunes:duration>00:05:44</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<itunes:episodeType>full</itunes:episodeType>
-<itunes:image href="https://earfixer.github.io/grews-feed/news/cover.jpg"/>
-<podcast:transcript url="https://earfixer.github.io/grews-feed/news/transcripts/GREWS-2026-12-10.vtt" type="text/vtt" language="en"/>
-</item>
 </channel>
 </rss>
