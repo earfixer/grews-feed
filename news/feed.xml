@@ -120,18 +120,5 @@
 <itunes:image href="https://earfixer.github.io/grews-feed/news/cover.jpg"/>
 <podcast:transcript url="https://earfixer.github.io/grews-feed/news/transcripts/GREWS-2026-12-13.vtt" type="text/vtt" language="en"/>
 </item>
-<item>
-<title>Blarpo News: Saturday, December 12, 2026</title>
-<description>Serbia explosives factory blast; Zaporizhzhia bus strikes and proposed holiday ceasefires; Iran tanker claims; shutdown averted with stopgap to March 19; Louisiana House runoffs today; Mississippi redistricting maps final; NOLA East solar farm; Gulf Coast Marathon; weekend storms.</description>
-<itunes:summary>Serbia explosives factory blast; Zaporizhzhia bus strikes and proposed holiday ceasefires; Iran tanker claims; shutdown averted with stopgap to March 19; Louisiana House runoffs today; Mississippi redistricting maps final; NOLA East solar farm; Gulf Coast Marathon; weekend storms.</itunes:summary>
-<pubDate>Sat, 12 Dec 2026 05:10:00 -0600</pubDate>
-<guid isPermaLink="false">GREWS-2026-12-12</guid>
-<enclosure url="https://github.com/earfixer/grews-feed/releases/download/GREWS-2026-12-12/GREWS-2026-12-12.mp3" length="2068272" type="audio/mpeg"/>
-<itunes:duration>00:05:45</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<itunes:episodeType>full</itunes:episodeType>
-<itunes:image href="https://earfixer.github.io/grews-feed/news/cover.jpg"/>
-<podcast:transcript url="https://earfixer.github.io/grews-feed/news/transcripts/GREWS-2026-12-12.vtt" type="text/vtt" language="en"/>
-</item>
 </channel>
 </rss>
