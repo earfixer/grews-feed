@@ -6,7 +6,7 @@
 <atom:link href="https://earfixer.github.io/grews-feed/news/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Blarpo News is Dr. Eric's personal morning news show, read by a British newsreader: world, national, and local news (New Orleans and the Mississippi Gulf Coast), told straight with both sides where there are two. Formerly The GREWS. Episodes are kept for one week.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 19 Dec 2026 05:10:00 -0600</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 05:10:00 -0600</lastBuildDate>
 <itunes:author>Blarpo</itunes:author>
 <itunes:summary>Blarpo News is Dr. Eric's personal morning news show, read by a British newsreader: world, national, and local news (New Orleans and the Mississippi Gulf Coast), told straight with both sides where there are two. Formerly The GREWS. Episodes are kept for one week.</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
@@ -16,6 +16,19 @@
 <image><url>https://earfixer.github.io/grews-feed/news/cover.jpg</url><title>Blarpo News</title><link>https://earfixer.github.io/grews-feed/</link></image>
 <itunes:category text="News"/>
 <podcast:locked>yes</podcast:locked>
+<item>
+<title>Blarpo News: Sunday, December 20, 2026</title>
+<description>Unverified Strait of Hormuz tanker explosion claims, nationwide protests in France over the 2027 austerity budget, Senate adjourns leaving the NDAA stalled over Iran, Guantanamo detention ruling and Somali refugee deportation directive, Christmas travel storm, Chalmette Battlefield 40-acre expansion, Gretna water repair, Biloxi holiday parade, and Jesuit's Wogan &amp; Bernard centennial.</description>
+<itunes:summary>Unverified Strait of Hormuz tanker explosion claims, nationwide protests in France over the 2027 austerity budget, Senate adjourns leaving the NDAA stalled over Iran, Guantanamo detention ruling and Somali refugee deportation directive, Christmas travel storm, Chalmette Battlefield 40-acre expansion, Gretna water repair, Biloxi holiday parade, and Jesuit's Wogan &amp; Bernard centennial.</itunes:summary>
+<pubDate>Sun, 20 Dec 2026 05:10:00 -0600</pubDate>
+<guid isPermaLink="false">GREWS-2026-12-20</guid>
+<enclosure url="https://github.com/earfixer/grews-feed/releases/download/GREWS-2026-12-20/GREWS-2026-12-20.mp3" length="3850508" type="audio/mpeg"/>
+<itunes:duration>00:10:42</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://earfixer.github.io/grews-feed/news/cover.jpg"/>
+<podcast:transcript url="https://earfixer.github.io/grews-feed/news/transcripts/GREWS-2026-12-20.vtt" type="text/vtt" language="en"/>
+</item>
 <item>
 <title>Blarpo News: Saturday, December 19, 2026</title>
 <description>Houthis claim Saudi energy strikes, Trump's South Korea troop warning, Luigi Mangione sentenced, five-year farm bill passes, historic US population slowdown, Louisiana Supreme Court strikes NOLA jail sanctuary policy, Horn Island crash report, Ocean Springs YMCA pool, and Jesuit's Jay-bardi Trophy.</description>
