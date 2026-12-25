@@ -6,7 +6,7 @@
 <atom:link href="https://earfixer.github.io/grews-feed/news/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Blarpo News is Dr. Eric's personal morning news show, read by a British newsreader: world, national, and local news (New Orleans and the Mississippi Gulf Coast), told straight with both sides where there are two. Formerly The GREWS. Episodes are kept for one week.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 24 Dec 2026 05:15:00 -0600</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 05:05:00 -0600</lastBuildDate>
 <itunes:author>Blarpo</itunes:author>
 <itunes:summary>Blarpo News is Dr. Eric's personal morning news show, read by a British newsreader: world, national, and local news (New Orleans and the Mississippi Gulf Coast), told straight with both sides where there are two. Formerly The GREWS. Episodes are kept for one week.</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
@@ -16,6 +16,19 @@
 <image><url>https://earfixer.github.io/grews-feed/news/cover.jpg</url><title>Blarpo News</title><link>https://earfixer.github.io/grews-feed/</link></image>
 <itunes:category text="News"/>
 <podcast:locked>yes</podcast:locked>
+<item>
+<title>Blarpo News: Friday, December 25, 2026</title>
+<description>Pakistan funeral bombing; Bethlehem, Pope Leo, and Ukraine truce; Trump on AI chip bill and white-collar offshoring; Christmas Eve storm; New Orleans and Jefferson Parish homicide drop; Gulf Coast freeze.</description>
+<itunes:summary>Pakistan funeral bombing; Bethlehem, Pope Leo, and Ukraine truce; Trump on AI chip bill and white-collar offshoring; Christmas Eve storm; New Orleans and Jefferson Parish homicide drop; Gulf Coast freeze.</itunes:summary>
+<pubDate>Fri, 25 Dec 2026 05:05:00 -0600</pubDate>
+<guid isPermaLink="false">GREWS-2026-12-25</guid>
+<enclosure url="https://github.com/earfixer/grews-feed/releases/download/GREWS-2026-12-25/GREWS-2026-12-25.mp3" length="3841056" type="audio/mpeg"/>
+<itunes:duration>00:10:40</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://earfixer.github.io/grews-feed/news/cover.jpg"/>
+<podcast:transcript url="https://earfixer.github.io/grews-feed/news/transcripts/GREWS-2026-12-25.vtt" type="text/vtt" language="en"/>
+</item>
 <item>
 <title>Blarpo News: Thursday, December 24, 2026</title>
 <description>Ukraine-Russia Christmas ceasefire, Peru mudslides, U.S.-China trade truce and AI chip bill, diesel drops below $5, New Orleans freeze and shelter move, Biloxi-Ocean Springs Bridge renaming, and Jesuit basketball title.</description>
