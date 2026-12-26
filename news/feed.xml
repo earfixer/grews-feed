@@ -107,31 +107,5 @@
 <itunes:image href="https://earfixer.github.io/grews-feed/news/cover.jpg"/>
 <podcast:transcript url="https://earfixer.github.io/grews-feed/news/transcripts/GREWS-2026-12-20.vtt" type="text/vtt" language="en"/>
 </item>
-<item>
-<title>Blarpo News: Saturday, December 19, 2026</title>
-<description>Houthis claim Saudi energy strikes, Trump's South Korea troop warning, Luigi Mangione sentenced, five-year farm bill passes, historic US population slowdown, Louisiana Supreme Court strikes NOLA jail sanctuary policy, Horn Island crash report, Ocean Springs YMCA pool, and Jesuit's Jay-bardi Trophy.</description>
-<itunes:summary>Houthis claim Saudi energy strikes, Trump's South Korea troop warning, Luigi Mangione sentenced, five-year farm bill passes, historic US population slowdown, Louisiana Supreme Court strikes NOLA jail sanctuary policy, Horn Island crash report, Ocean Springs YMCA pool, and Jesuit's Jay-bardi Trophy.</itunes:summary>
-<pubDate>Sat, 19 Dec 2026 05:10:00 -0600</pubDate>
-<guid isPermaLink="false">GREWS-2026-12-19</guid>
-<enclosure url="https://github.com/earfixer/grews-feed/releases/download/GREWS-2026-12-19/GREWS-2026-12-19.mp3" length="3656396" type="audio/mpeg"/>
-<itunes:duration>00:10:09</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<itunes:episodeType>full</itunes:episodeType>
-<itunes:image href="https://earfixer.github.io/grews-feed/news/cover.jpg"/>
-<podcast:transcript url="https://earfixer.github.io/grews-feed/news/transcripts/GREWS-2026-12-19.vtt" type="text/vtt" language="en"/>
-</item>
-<item>
-<title>Blarpo News: Friday, December 18, 2026</title>
-<description>Hormuz tanker escalation, Sara Duterte impeachment conviction, Japan rate hike and defense buildup, Epstein veto override, Lutnick Nvidia hearing, New Orleans data center ban, Biloxi and Jesuit updates.</description>
-<itunes:summary>Hormuz tanker escalation, Sara Duterte impeachment conviction, Japan rate hike and defense buildup, Epstein veto override, Lutnick Nvidia hearing, New Orleans data center ban, Biloxi and Jesuit updates.</itunes:summary>
-<pubDate>Fri, 18 Dec 2026 05:10:00 -0600</pubDate>
-<guid isPermaLink="false">GREWS-2026-12-18</guid>
-<enclosure url="https://github.com/earfixer/grews-feed/releases/download/GREWS-2026-12-18/GREWS-2026-12-18.mp3" length="4070592" type="audio/mpeg"/>
-<itunes:duration>00:11:18</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<itunes:episodeType>full</itunes:episodeType>
-<itunes:image href="https://earfixer.github.io/grews-feed/news/cover.jpg"/>
-<podcast:transcript url="https://earfixer.github.io/grews-feed/news/transcripts/GREWS-2026-12-18.vtt" type="text/vtt" language="en"/>
-</item>
 </channel>
 </rss>
