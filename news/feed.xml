@@ -6,7 +6,7 @@
 <atom:link href="https://earfixer.github.io/grews-feed/news/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Blarpo News is Dr. Eric's personal morning news show, read by a British newsreader: world, national, and local news (New Orleans and the Mississippi Gulf Coast), told straight with both sides where there are two. Formerly The GREWS. Episodes are kept for one week.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 26 Dec 2026 05:10:00 -0600</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 05:07:00 -0600</lastBuildDate>
 <itunes:author>Blarpo</itunes:author>
 <itunes:summary>Blarpo News is Dr. Eric's personal morning news show, read by a British newsreader: world, national, and local news (New Orleans and the Mississippi Gulf Coast), told straight with both sides where there are two. Formerly The GREWS. Episodes are kept for one week.</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
@@ -16,6 +16,19 @@
 <image><url>https://earfixer.github.io/grews-feed/news/cover.jpg</url><title>Blarpo News</title><link>https://earfixer.github.io/grews-feed/</link></image>
 <itunes:category text="News"/>
 <podcast:locked>yes</podcast:locked>
+<item>
+<title>Blarpo News: Sunday, December 27, 2026</title>
+<description>Israel kills Hezbollah military chief near Beirut; Ukraine braces after Kyiv strikes; Sheikh Hasina plans return to Bangladesh; Trump weighs Cuba action as new Congress nears; St. Tammany tax fallout; Singing River naloxone machines; New Orleans weather.</description>
+<itunes:summary>Israel kills Hezbollah military chief near Beirut; Ukraine braces after Kyiv strikes; Sheikh Hasina plans return to Bangladesh; Trump weighs Cuba action as new Congress nears; St. Tammany tax fallout; Singing River naloxone machines; New Orleans weather.</itunes:summary>
+<pubDate>Sun, 27 Dec 2026 05:07:00 -0600</pubDate>
+<guid isPermaLink="false">GREWS-2026-12-27</guid>
+<enclosure url="https://github.com/earfixer/grews-feed/releases/download/GREWS-2026-12-27/GREWS-2026-12-27.mp3" length="3740976" type="audio/mpeg"/>
+<itunes:duration>00:10:23</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://earfixer.github.io/grews-feed/news/cover.jpg"/>
+<podcast:transcript url="https://earfixer.github.io/grews-feed/news/transcripts/GREWS-2026-12-27.vtt" type="text/vtt" language="en"/>
+</item>
 <item>
 <title>Blarpo News: Saturday, December 26, 2026</title>
 <description>Russia resumes Ukraine strikes after Christmas truce; Iran-backed Iraqi militia claims Kuwait drone attack; U.S. winter flu surge and CDC messaging debate; post-Christmas storm aftermath; Jan. 1 Louisiana and Mississippi laws and coastal rules.</description>
