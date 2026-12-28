@@ -120,18 +120,5 @@
 <itunes:image href="https://earfixer.github.io/grews-feed/news/cover.jpg"/>
 <podcast:transcript url="https://earfixer.github.io/grews-feed/news/transcripts/GREWS-2026-12-21.vtt" type="text/vtt" language="en"/>
 </item>
-<item>
-<title>Blarpo News: Sunday, December 20, 2026</title>
-<description>Unverified Strait of Hormuz tanker explosion claims, nationwide protests in France over the 2027 austerity budget, Senate adjourns leaving the NDAA stalled over Iran, Guantanamo detention ruling and Somali refugee deportation directive, Christmas travel storm, Chalmette Battlefield 40-acre expansion, Gretna water repair, Biloxi holiday parade, and Jesuit's Wogan &amp; Bernard centennial.</description>
-<itunes:summary>Unverified Strait of Hormuz tanker explosion claims, nationwide protests in France over the 2027 austerity budget, Senate adjourns leaving the NDAA stalled over Iran, Guantanamo detention ruling and Somali refugee deportation directive, Christmas travel storm, Chalmette Battlefield 40-acre expansion, Gretna water repair, Biloxi holiday parade, and Jesuit's Wogan &amp; Bernard centennial.</itunes:summary>
-<pubDate>Sun, 20 Dec 2026 05:10:00 -0600</pubDate>
-<guid isPermaLink="false">GREWS-2026-12-20</guid>
-<enclosure url="https://github.com/earfixer/grews-feed/releases/download/GREWS-2026-12-20/GREWS-2026-12-20.mp3" length="3850508" type="audio/mpeg"/>
-<itunes:duration>00:10:42</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<itunes:episodeType>full</itunes:episodeType>
-<itunes:image href="https://earfixer.github.io/grews-feed/news/cover.jpg"/>
-<podcast:transcript url="https://earfixer.github.io/grews-feed/news/transcripts/GREWS-2026-12-20.vtt" type="text/vtt" language="en"/>
-</item>
 </channel>
 </rss>
