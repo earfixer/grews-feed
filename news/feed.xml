@@ -107,31 +107,5 @@
 <itunes:image href="https://earfixer.github.io/grews-feed/news/cover.jpg"/>
 <podcast:transcript url="https://earfixer.github.io/grews-feed/news/transcripts/GREWS-2026-12-23.vtt" type="text/vtt" language="en"/>
 </item>
-<item>
-<title>Blarpo News: Tuesday, December 22, 2026</title>
-<description>Middle East strikes &amp; Trump-Eisenkot summit; UN caretaker chief Catherine Pollard; NDAA 65-year streak broken &amp; AI chip bill; stay-at-home childcare proposal; New Orleans off negative credit watch; MS Gulf Coast runway, seafood &amp; Ocean Springs YMCA; Jesuit High School; severe storm warning</description>
-<itunes:summary>Middle East strikes &amp; Trump-Eisenkot summit; UN caretaker chief Catherine Pollard; NDAA 65-year streak broken &amp; AI chip bill; stay-at-home childcare proposal; New Orleans off negative credit watch; MS Gulf Coast runway, seafood &amp; Ocean Springs YMCA; Jesuit High School; severe storm warning</itunes:summary>
-<pubDate>Tue, 22 Dec 2026 05:15:00 -0600</pubDate>
-<guid isPermaLink="false">GREWS-2026-12-22</guid>
-<enclosure url="https://github.com/earfixer/grews-feed/releases/download/GREWS-2026-12-22/GREWS-2026-12-22.mp3" length="3745100" type="audio/mpeg"/>
-<itunes:duration>00:10:24</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<itunes:episodeType>full</itunes:episodeType>
-<itunes:image href="https://earfixer.github.io/grews-feed/news/cover.jpg"/>
-<podcast:transcript url="https://earfixer.github.io/grews-feed/news/transcripts/GREWS-2026-12-22.vtt" type="text/vtt" language="en"/>
-</item>
-<item>
-<title>Blarpo News: Monday, December 21, 2026</title>
-<description>Middle East oil route attacks, deadly Beirut rally, Senate AI chip curbs and lame-duck bills, New Orleans ARPA grant lawsuits, USM Ocean Springs aquaculture grant, and Jesuit High School news.</description>
-<itunes:summary>Middle East oil route attacks, deadly Beirut rally, Senate AI chip curbs and lame-duck bills, New Orleans ARPA grant lawsuits, USM Ocean Springs aquaculture grant, and Jesuit High School news.</itunes:summary>
-<pubDate>Mon, 21 Dec 2026 05:10:00 -0600</pubDate>
-<guid isPermaLink="false">GREWS-2026-12-21</guid>
-<enclosure url="https://github.com/earfixer/grews-feed/releases/download/GREWS-2026-12-21/GREWS-2026-12-21.mp3" length="3876480" type="audio/mpeg"/>
-<itunes:duration>00:10:46</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<itunes:episodeType>full</itunes:episodeType>
-<itunes:image href="https://earfixer.github.io/grews-feed/news/cover.jpg"/>
-<podcast:transcript url="https://earfixer.github.io/grews-feed/news/transcripts/GREWS-2026-12-21.vtt" type="text/vtt" language="en"/>
-</item>
 </channel>
 </rss>
