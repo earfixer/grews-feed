@@ -6,7 +6,7 @@
 <atom:link href="https://earfixer.github.io/grews-feed/news/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Blarpo News is Dr. Eric's personal morning news show, read by a British newsreader: world, national, and local news (New Orleans and the Mississippi Gulf Coast), told straight with both sides where there are two. Formerly The GREWS. Episodes are kept for one week.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 29 Dec 2026 05:35:00 -0600</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 05:20:00 -0600</lastBuildDate>
 <itunes:author>Blarpo</itunes:author>
 <itunes:summary>Blarpo News is Dr. Eric's personal morning news show, read by a British newsreader: world, national, and local news (New Orleans and the Mississippi Gulf Coast), told straight with both sides where there are two. Formerly The GREWS. Episodes are kept for one week.</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
@@ -16,6 +16,19 @@
 <image><url>https://earfixer.github.io/grews-feed/news/cover.jpg</url><title>Blarpo News</title><link>https://earfixer.github.io/grews-feed/</link></image>
 <itunes:category text="News"/>
 <podcast:locked>yes</podcast:locked>
+<item>
+<title>Blarpo News: Wednesday, December 30, 2026</title>
+<description>Cuba: talk of talks after the strikes and a U.N. showdown; Ukraine power-grid strikes before a prisoner swap and New Year truce; judge's Truth Social ruling; Google AI code theft; Six Flags site financing; LaPlace alligator death; Kenner sting; Scott Colom's committees; Coast New Year's Eve; Jesuit basketball; weather</description>
+<itunes:summary>Cuba: talk of talks after the strikes and a U.N. showdown; Ukraine power-grid strikes before a prisoner swap and New Year truce; judge's Truth Social ruling; Google AI code theft; Six Flags site financing; LaPlace alligator death; Kenner sting; Scott Colom's committees; Coast New Year's Eve; Jesuit basketball; weather</itunes:summary>
+<pubDate>Wed, 30 Dec 2026 05:20:00 -0600</pubDate>
+<guid isPermaLink="false">GREWS-2026-12-30</guid>
+<enclosure url="https://github.com/earfixer/grews-feed/releases/download/GREWS-2026-12-30/GREWS-2026-12-30.mp3" length="3899808" type="audio/mpeg"/>
+<itunes:duration>00:10:50</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://earfixer.github.io/grews-feed/news/cover.jpg"/>
+<podcast:transcript url="https://earfixer.github.io/grews-feed/news/transcripts/GREWS-2026-12-30.vtt" type="text/vtt" language="en"/>
+</item>
 <item>
 <title>Blarpo News: Tuesday, December 29, 2026</title>
 <description>US strikes on Cuba: world reaction, UN Security Council meeting, Shield of the Americas at Mar-a-Lago; Democrats plan war powers push; deadly nor'easter; new veterans law; Ukraine and Gaza; Louisiana and Mississippi leaders react; JJIC escape update; Coast crash stats, New Year's plans and weather.</description>
