@@ -120,18 +120,5 @@
 <itunes:image href="https://earfixer.github.io/grews-feed/news/cover.jpg"/>
 <podcast:transcript url="https://earfixer.github.io/grews-feed/news/transcripts/GREWS-2026-12-24.vtt" type="text/vtt" language="en"/>
 </item>
-<item>
-<title>Blarpo News: Wednesday, December 23, 2026</title>
-<description>Russian missile strikes ahead of Ukraine Christmas ceasefire; Trump meets Israeli PM Eisenkot at Mar-a-Lago; Red Cross HQ sale dispute; White House AI memo; Gulf Coast severe storms and Christmas freeze; Jefferson Parish phishing scam audit.</description>
-<itunes:summary>Russian missile strikes ahead of Ukraine Christmas ceasefire; Trump meets Israeli PM Eisenkot at Mar-a-Lago; Red Cross HQ sale dispute; White House AI memo; Gulf Coast severe storms and Christmas freeze; Jefferson Parish phishing scam audit.</itunes:summary>
-<pubDate>Wed, 23 Dec 2026 05:10:00 -0600</pubDate>
-<guid isPermaLink="false">GREWS-2026-12-23</guid>
-<enclosure url="https://github.com/earfixer/grews-feed/releases/download/GREWS-2026-12-23/GREWS-2026-12-23.mp3" length="3778940" type="audio/mpeg"/>
-<itunes:duration>00:10:30</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<itunes:episodeType>full</itunes:episodeType>
-<itunes:image href="https://earfixer.github.io/grews-feed/news/cover.jpg"/>
-<podcast:transcript url="https://earfixer.github.io/grews-feed/news/transcripts/GREWS-2026-12-23.vtt" type="text/vtt" language="en"/>
-</item>
 </channel>
 </rss>

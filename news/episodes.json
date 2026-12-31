@@ -94,17 +94,5 @@
     "duration": "00:10:56",
     "transcript_url": "https://earfixer.github.io/grews-feed/news/transcripts/GREWS-2026-12-24.vtt",
     "tag": "GREWS-2026-12-24"
-  },
-  {
-    "guid": "GREWS-2026-12-23",
-    "title": "Blarpo News: Wednesday, December 23, 2026",
-    "description": "Russian missile strikes ahead of Ukraine Christmas ceasefire; Trump meets Israeli PM Eisenkot at Mar-a-Lago; Red Cross HQ sale dispute; White House AI memo; Gulf Coast severe storms and Christmas freeze; Jefferson Parish phishing scam audit.",
-    "pubdate_iso": "2026-12-23T11:10:00+00:00",
-    "pubdate_rfc": "Wed, 23 Dec 2026 05:10:00 -0600",
-    "mp3_url": "https://github.com/earfixer/grews-feed/releases/download/GREWS-2026-12-23/GREWS-2026-12-23.mp3",
-    "length": 3778940,
-    "duration": "00:10:30",
-    "transcript_url": "https://earfixer.github.io/grews-feed/news/transcripts/GREWS-2026-12-23.vtt",
-    "tag": "GREWS-2026-12-23"
   }
 ]
