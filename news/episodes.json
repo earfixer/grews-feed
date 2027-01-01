@@ -1,5 +1,17 @@
 [
   {
+    "guid": "GREWS-2027-01-01",
+    "title": "Blarpo News: Friday, January 1, 2027",
+    "description": "Cuba signals openness to dialogue; Trump weighs Iran strikes; Ukraine New Year truce and prisoner swap; Netanyahu vs. Eisenkot; new Congress Sunday; new Louisiana laws; Mississippi tax cut and session; Biloxi shooting charges; weather.",
+    "pubdate_iso": "2027-01-01T11:10:00+00:00",
+    "pubdate_rfc": "Fri, 01 Jan 2027 05:10:00 -0600",
+    "mp3_url": "https://github.com/earfixer/grews-feed/releases/download/GREWS-2027-01-01/GREWS-2027-01-01.mp3",
+    "length": 3949056,
+    "duration": "00:10:58",
+    "transcript_url": "https://earfixer.github.io/grews-feed/news/transcripts/GREWS-2027-01-01.vtt",
+    "tag": "GREWS-2027-01-01"
+  },
+  {
     "guid": "GREWS-2026-12-31",
     "title": "Blarpo News: Thursday, December 31, 2026",
     "description": "Cuba: talks or no talks, War Powers notice, stranded Americans; Ukraine New Year truce and record POW swap; Israel's Netanyahu vs. new PM Eisenkot; new Congress Sunday; California storm; New Orleans NYE security on Bourbon Street attack anniversary; Biloxi shooting; Coast hotels; weather.",
