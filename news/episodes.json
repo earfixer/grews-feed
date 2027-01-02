@@ -1,5 +1,17 @@
 [
   {
+    "guid": "GREWS-2027-01-02",
+    "title": "Blarpo News: Saturday, January 2, 2027",
+    "description": "US and Israel relaunch strikes on Iran; Ukraine truce ends; Cuba standoff; new Democratic Congress vows to act on war powers; Pascagoula standoff, Gulfport shooting, and the weekend-to-Monday rain outlook.",
+    "pubdate_iso": "2027-01-02T11:05:00+00:00",
+    "pubdate_rfc": "Sat, 02 Jan 2027 05:05:00 -0600",
+    "mp3_url": "https://github.com/earfixer/grews-feed/releases/download/GREWS-2027-01-02/GREWS-2027-01-02.mp3",
+    "length": 3802608,
+    "duration": "00:10:34",
+    "transcript_url": "https://earfixer.github.io/grews-feed/news/transcripts/GREWS-2027-01-02.vtt",
+    "tag": "GREWS-2027-01-02"
+  },
+  {
     "guid": "GREWS-2027-01-01",
     "title": "Blarpo News: Friday, January 1, 2027",
     "description": "Cuba signals openness to dialogue; Trump weighs Iran strikes; Ukraine New Year truce and prisoner swap; Netanyahu vs. Eisenkot; new Congress Sunday; new Louisiana laws; Mississippi tax cut and session; Biloxi shooting charges; weather.",

@@ -6,7 +6,7 @@
 <atom:link href="https://earfixer.github.io/grews-feed/news/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Blarpo News is Dr. Eric's personal morning news show, read by a British newsreader: world, national, and local news (New Orleans and the Mississippi Gulf Coast), told straight with both sides where there are two. Formerly The GREWS. Episodes are kept for one week.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 01 Jan 2027 05:10:00 -0600</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 05:05:00 -0600</lastBuildDate>
 <itunes:author>Blarpo</itunes:author>
 <itunes:summary>Blarpo News is Dr. Eric's personal morning news show, read by a British newsreader: world, national, and local news (New Orleans and the Mississippi Gulf Coast), told straight with both sides where there are two. Formerly The GREWS. Episodes are kept for one week.</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
@@ -16,6 +16,19 @@
 <image><url>https://earfixer.github.io/grews-feed/news/cover.jpg</url><title>Blarpo News</title><link>https://earfixer.github.io/grews-feed/</link></image>
 <itunes:category text="News"/>
 <podcast:locked>yes</podcast:locked>
+<item>
+<title>Blarpo News: Saturday, January 2, 2027</title>
+<description>US and Israel relaunch strikes on Iran; Ukraine truce ends; Cuba standoff; new Democratic Congress vows to act on war powers; Pascagoula standoff, Gulfport shooting, and the weekend-to-Monday rain outlook.</description>
+<itunes:summary>US and Israel relaunch strikes on Iran; Ukraine truce ends; Cuba standoff; new Democratic Congress vows to act on war powers; Pascagoula standoff, Gulfport shooting, and the weekend-to-Monday rain outlook.</itunes:summary>
+<pubDate>Sat, 02 Jan 2027 05:05:00 -0600</pubDate>
+<guid isPermaLink="false">GREWS-2027-01-02</guid>
+<enclosure url="https://github.com/earfixer/grews-feed/releases/download/GREWS-2027-01-02/GREWS-2027-01-02.mp3" length="3802608" type="audio/mpeg"/>
+<itunes:duration>00:10:34</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://earfixer.github.io/grews-feed/news/cover.jpg"/>
+<podcast:transcript url="https://earfixer.github.io/grews-feed/news/transcripts/GREWS-2027-01-02.vtt" type="text/vtt" language="en"/>
+</item>
 <item>
 <title>Blarpo News: Friday, January 1, 2027</title>
 <description>Cuba signals openness to dialogue; Trump weighs Iran strikes; Ukraine New Year truce and prisoner swap; Netanyahu vs. Eisenkot; new Congress Sunday; new Louisiana laws; Mississippi tax cut and session; Biloxi shooting charges; weather.</description>
